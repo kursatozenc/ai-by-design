@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.svg" alt="AI by Design — a working guide" width="100%">
+</p>
+
 # AI by Design
 
 **Adapting to AI is a design problem, not a technology problem.**

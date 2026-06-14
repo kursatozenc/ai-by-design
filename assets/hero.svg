@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI by Design — a working guide">
+  <rect width="1200" height="360" fill="#ffffff"/>
+  <rect x="12" y="12" width="1176" height="336" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+
+  <!-- eyebrow -->
+  <circle cx="58" cy="70" r="5" fill="#ff2d17"/>
+  <text x="74" y="75" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" letter-spacing="3" fill="#8a8a8a">FRAMEWORKS · PRACTICES · PROMPTS · EXPERIMENTS</text>
+
+  <!-- wordmark line 1 -->
+  <text x="50" y="200" font-family="'Space Grotesk','Archivo','Helvetica Neue',Arial,sans-serif" font-size="120" font-weight="700" letter-spacing="-5" fill="#0a0a0a">AI by</text>
+
+  <!-- logo mark: red cursor + yellow sparkle (from the site hero) -->
+  <g transform="translate(432,92) scale(2.7)">
+    <path d="M8 4 L8 32 L16 24 L20 34 L25 32 L21 22 L30 22 Z" fill="#ff2d17" stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M34 6 L35.2 10 L39 11 L35.2 12 L34 16 L32.8 12 L29 11 L32.8 10 Z" fill="#ffce00" stroke="#0a0a0a" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+
+  <!-- wordmark line 2 -->
+  <text x="50" y="312" font-family="'Space Grotesk','Archivo','Helvetica Neue',Arial,sans-serif" font-size="120" font-weight="700" letter-spacing="-5" fill="#0a0a0a">Design.</text>
+
+  <!-- three scales of practice -->
+  <text x="700" y="182" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" letter-spacing="3" fill="#8a8a8a">THREE SCALES OF PRACTICE</text>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="15" letter-spacing="2" fill="#0a0a0a">
+    <circle cx="706" cy="221" r="6" fill="#ff2d17"/>
+    <text x="721" y="227">INDIVIDUAL</text>
+    <circle cx="882" cy="221" r="6" fill="#ffce00"/>
+    <text x="897" y="227">TEAM</text>
+    <circle cx="992" cy="221" r="6" fill="#1e3cff"/>
+    <text x="1007" y="227">ORG</text>
+  </g>
+</svg>
