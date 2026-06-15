@@ -16,12 +16,12 @@ Each practice lists its **level, effort, format, setting, and theme**, a descrip
 
 ## Featured: practices I've designed and run
 
-These five are in-house — things I've designed and facilitated myself, at JPMorgan Chase and Stanford d.school. The scaled library in [individual](individual.md), [team](team.md), and [org](org.md) curates practices from across the field.
+These five are in-house — things I've designed and facilitated myself, inside a large financial organization and at Stanford d.school. The scaled library in [individual](individual.md), [team](team.md), and [org](org.md) curates practices from across the field.
 
 ### AI Design Day
 *Org · High effort · Workshop · In-Person · Experimentation*
 
-A full-day workshop I designed and ran for a 130-person design organization at JPMorgan Chase. Designers worked in teams to generate AI-assisted solutions to four real financial use cases — not hypothetical scenarios, but live problems the Payments organization was grappling with. The core method was capability matchmaking: rather than asking designers to brainstorm freely, we gave each team a set of AI capability cards drawn from the AI Design Kit. The cards shift the conversation from "what can AI do" to "which capability fits this human need at this step." The outcomes from that day are now informing the future vision for the Payments organization.
+A full-day workshop I designed and ran for a 130-person design organization at a large financial institution. Designers worked in teams to generate AI-assisted solutions to four real financial use cases — not hypothetical scenarios, but live problems one of its core business units was grappling with. The core method was capability matchmaking: rather than asking designers to brainstorm freely, we gave each team a set of AI capability cards drawn from the AI Design Kit. The cards shift the conversation from "what can AI do" to "which capability fits this human need at this step." The outcomes from that day are now informing the future vision for that organization.
 
 **How:**
 1. Select 3–5 real use cases from your organization — not generic scenarios. The more grounded the problem, the more useful the output.
@@ -34,7 +34,7 @@ Reference: [AI Design Kit](https://aidesignkit.github.io/)
 ### Designing AI as Your Teammate
 *Team · Medium effort · Workshop · In-Person · Skill Building*
 
-A workshop I've run for 200+ people across JPMorgan Chase and Stanford d.school, built around the idea that the design decisions that matter most about AI aren't technical — they're about role, relationship, and trust. Participants don't learn how to prompt; they work through how to define what a good AI teammate looks like for their specific context: what it should own, what it should hand back, how it should communicate, and where the human stays in the loop. The session reframes AI from a tool you use to a collaborator you design. It's the workshop this work is named after.
+A workshop I've run for 200+ people across a large financial organization and Stanford d.school, built around the idea that the design decisions that matter most about AI aren't technical — they're about role, relationship, and trust. Participants don't learn how to prompt; they work through how to define what a good AI teammate looks like for their specific context: what it should own, what it should hand back, how it should communicate, and where the human stays in the loop. The session reframes AI from a tool you use to a collaborator you design. It's the workshop this work is named after.
 
 **How:**
 1. Open with the three relationship modes — designing with AI, for AI, and the AI itself — so participants have a frame before they start designing.
@@ -47,7 +47,7 @@ Reference: [The Future of Teamwork with AI (d.school)](https://dschool.stanford.
 ### Design a Ritual for AI Adoption
 *Team · Medium effort · Workshop · Live · Community & Sharing*
 
-A workshop I ran with our internal Community of Practice at JPMorgan Chase, drawing on the ritual design methods from my books (*Rituals for Work*, *Rituals for Virtual Meetings*). The premise: AI adoption fails not because of capability gaps but because teams don't build the shared habits and repeated structures that make new behavior stick. A ritual isn't a policy or a process — it's a meaningful, repeated practice that a group does together and makes their own. In this workshop, teams design their own ritual for integrating AI into their work.
+A workshop I ran with an internal Community of Practice at a large financial organization, drawing on the ritual design methods from my books (*Rituals for Work*, *Rituals for Virtual Meetings*). The premise: AI adoption fails not because of capability gaps but because teams don't build the shared habits and repeated structures that make new behavior stick. A ritual isn't a policy or a process — it's a meaningful, repeated practice that a group does together and makes their own. In this workshop, teams design their own ritual for integrating AI into their work.
 
 **How:**
 1. Start by mapping an existing team ritual to show what the structure looks like — a standup, a retrospective, a Friday wind-down. People design better rituals when they've named what makes an existing one work.
@@ -69,7 +69,7 @@ The simplest practice on this list: I pair up with a teammate and we build somet
 ### AI Community of Practice
 *Org · Low effort · Community · Any · Community & Sharing*
 
-An every-other-Friday gathering I now lead within JPMorgan Chase's design organization. We restructured it around one core format: people share inflight work — something they're actively building or thinking through with AI, not polished case studies or finished projects. Inflight work is harder to share but more useful to watch. The sessions create a low-stakes space where designers can say "I'm not sure this is working" and get real-time reactions from peers navigating the same territory. What started as a knowledge-sharing group has become one of the most honest spaces in the org for talking about what AI actually looks like in practice.
+An every-other-Friday gathering I now lead within a large financial organization's design team. We restructured it around one core format: people share inflight work — something they're actively building or thinking through with AI, not polished case studies or finished projects. Inflight work is harder to share but more useful to watch. The sessions create a low-stakes space where designers can say "I'm not sure this is working" and get real-time reactions from peers navigating the same territory. What started as a knowledge-sharing group has become one of the most honest spaces in the org for talking about what AI actually looks like in practice.
 
 **How:**
 1. Anchor every session to inflight work, not retrospective case studies. The norm of sharing unfinished things takes a few sessions to establish but makes the group far more useful.

@@ -8,7 +8,7 @@
 
 A working guide to integrating AI intentionally — at the scale of individual practice, team collaboration, and organizational architecture. Frameworks, practices, prompts, and experiments, tested in Stanford d.school workshops and live product work.
 
-By [Kursat Ozenc, PhD](#about) — Executive Design Director at JPMorgan Chase, lecturer at Stanford d.school.
+By [Kursat Ozenc, PhD](#about) — designer, educator, and lecturer at Stanford d.school.
 
 > This repository is the guide version of the [AI by Design](https://designmeetsai.substack.com) work. It collects the written content in one browsable place. Subscribe to the [Design Meets AI](https://designmeetsai.substack.com) newsletter for new thinking as it's published.
 
@@ -84,15 +84,11 @@ Five theses on designing with AI. The longer arguments live throughout this guid
 
 ## About
 
-I'm Kursat — an Executive Design Director at JPMorgan Chase, a lecturer at Stanford d.school, and someone who has spent a long time thinking about why humans and organizations resist change even when they know they need it.
+By **Kursat Ozenc, PhD** — designer, educator, and author of *Rituals for Work* and *Rituals for Virtual Meetings* (Wiley). AI by Design is my working point of view on integrating AI intentionally, drawn from teaching, research, and live product work.
 
-That question led me to write two books on workplace ritual (*Rituals for Work* and *Rituals for Virtual Meetings*, Wiley), and more recently, to the work you'll find here.
+The practices, frameworks, and experiments here are a mix: some are things I've designed and run myself; others I'm curating from people in the field whose thinking I find worth sharing. I try to be clear about which is which.
 
-AI by Design is my working point of view on what it means to integrate AI intentionally. The thesis I keep returning to: **adapting to AI is a design problem, not a technology problem.**
-
-The practices, frameworks, and experiments here are a mix. Some are things I've designed and run myself — in d.school workshops, JPMC product work, and the research I publish in my Design Meets AI newsletter. Others are work I'm curating from people in the field whose thinking I find worth sharing. I try to be clear about which is which.
-
-If you're wrestling with something similar — or want to push back on anything here — I'd like to hear from you.
+If you want to push back on anything here, I'd like to hear from you.
 
 - Newsletter → [Design Meets AI](https://designmeetsai.substack.com)
 - Stanford d.school → [dschool.stanford.edu](https://dschool.stanford.edu)
